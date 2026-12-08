@@ -34,3 +34,4 @@ router.patch('/:id/registrations/:registrationId/checkin', toggleCheckIn);
 router.get('/:id/registrations/export', exportEventParticipantsCsv);
 
 export default router;
+

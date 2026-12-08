@@ -297,3 +297,4 @@ export default function ParticipantsTab({ event, stats }) {
     </div>
   );
 }
+

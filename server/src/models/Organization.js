@@ -57,3 +57,4 @@ organizationSchema.methods.toPublicJSON = function () {
 };
 
 export default mongoose.model('Organization', organizationSchema);
+

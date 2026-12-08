@@ -99,3 +99,4 @@ export default function TicketPassModal({ registration, event }) {
     </div>
   );
 }
+

@@ -686,3 +686,4 @@ export default function LandingBuilderTab({ event, organization, onEventUpdated 
     </div>
   );
 }
+

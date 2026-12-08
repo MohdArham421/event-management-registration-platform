@@ -7,3 +7,4 @@ const router = Router();
 router.get('/', verifyOrgToken, getOrganizationDashboard);
 
 export default router;
+

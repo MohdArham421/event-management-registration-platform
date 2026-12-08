@@ -192,3 +192,4 @@ export default function TicketsTab({ event, onEventUpdated }) {
     </form>
   );
 }
+

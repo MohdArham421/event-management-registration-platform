@@ -75,3 +75,4 @@ const registrationSchema = new mongoose.Schema(
 registrationSchema.index({ eventId: 1, participantEmail: 1 }, { unique: true });
 
 export default mongoose.model('Registration', registrationSchema);
+

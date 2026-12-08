@@ -72,3 +72,4 @@ export const verifyAdminToken = asyncHandler(async (req, _res, next) => {
   req.admin = { email: payload.email };
   next();
 });
+

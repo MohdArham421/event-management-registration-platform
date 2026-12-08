@@ -17,3 +17,4 @@ router.post('/upload', uploadAttachment.single('file'), uploadPublicAttachment);
 router.get('/tickets/:registrationId', getPublicTicket);
 
 export default router;
+

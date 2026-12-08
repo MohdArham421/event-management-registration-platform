@@ -18,3 +18,4 @@ router.patch('/profile', verifyOrgToken, uploadImage.single('logo'), updateProfi
 router.post('/upload', verifyOrgToken, uploadImage.single('file'), uploadAsset);
 
 export default router;
+

@@ -368,3 +368,4 @@ export default function LandingPageRenderer({ event, organization, registrationS
     </div>
   );
 }
+

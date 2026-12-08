@@ -10,3 +10,4 @@ export async function connectDB() {
   await mongoose.connect(env.mongodbUri);
   return mongoose.connection;
 }
+

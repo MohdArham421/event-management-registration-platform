@@ -51,3 +51,4 @@ export function buildParticipantsCsv(registrations = [], formFields = []) {
 
   return [headers.map(escapeCsvCell).join(','), ...rows].join('\r\n');
 }
+

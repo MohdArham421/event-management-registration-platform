@@ -28,3 +28,4 @@ export async function generateUniqueEventSlug(baseText, excludeEventId = null) {
     candidate = `${base}-${counter}`;
   }
 }
+

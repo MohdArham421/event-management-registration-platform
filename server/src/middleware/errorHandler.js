@@ -48,3 +48,4 @@ export function errorMiddleware(err, req, res, _next) {
     ...(details ? { details } : {}),
   });
 }
+

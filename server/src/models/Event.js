@@ -332,3 +332,4 @@ export function createDefaultFormFields() {
 }
 
 export default mongoose.model('Event', eventSchema);
+

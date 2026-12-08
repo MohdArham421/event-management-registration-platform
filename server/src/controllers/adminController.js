@@ -85,3 +85,4 @@ export const toggleEventTakeDown = asyncHandler(async (req, res) => {
 
   res.json({ success: true, event });
 });
+

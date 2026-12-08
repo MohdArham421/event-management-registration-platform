@@ -15,3 +15,4 @@ router.patch('/organizations/:orgId/toggle', verifyAdminToken, toggleOrganizatio
 router.patch('/events/:eventId/takedown', verifyAdminToken, toggleEventTakeDown);
 
 export default router;
+

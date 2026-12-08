@@ -128,3 +128,4 @@ export const uploadAsset = asyncHandler(async (req, res) => {
     url: `/uploads/${req.file.filename}`,
   });
 });
+

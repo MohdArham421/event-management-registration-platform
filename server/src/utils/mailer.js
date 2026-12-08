@@ -79,3 +79,4 @@ export async function sendRegistrationConfirmationEmail({
     return { sent: false, mode: 'error-ignored', error: err.message };
   }
 }
+

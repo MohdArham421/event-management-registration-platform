@@ -401,3 +401,4 @@ export const exportEventParticipantsCsv = asyncHandler(async (req, res) => {
   res.setHeader('Content-Disposition', `attachment; filename="${event.slug}-participants.csv"`);
   res.send(csvContent);
 });
+

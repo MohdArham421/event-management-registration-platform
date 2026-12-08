@@ -360,3 +360,4 @@ export default function FormBuilderTab({ event, onEventUpdated }) {
     </div>
   );
 }
+
